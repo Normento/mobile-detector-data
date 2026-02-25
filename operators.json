@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-02-25",
+  "countries": {
+    "BJ": {
+      "countryCode": "229",
+      "isoCode": "BJ",
+      "name": "Benin",
+      "aliases": ["benin", "BJ", "229", "+229", "bj"],
+      "format": {
+        "mobile": {
+          "pattern": "01XX XX XX XX",
+          "requiredPrefix": "01",
+          "minLength": 8,
+          "maxLength": 10,
+          "fullLength": 10
+        }
+      },
+      "validation": {
+        "pattern": "^01\\d{8}$",
+        "description": "Mobile numbers must start with 01 followed by 8 digits"
+      },
+      "operators": {
+        "MTN": {
+          "name": "MTN Benin",
+          "prefixes": [42, 46, 50, 51, 52, 53, 54, 56, 57, 59, 61, 62, 66, 67, 69, 90, 91, 96, 97],
+          "metadata": {
+            "website": "https://www.mtn.bj",
+            "color": "#FFCC00"
+          }
+        },
+        "Moov": {
+          "name": "Moov Africa Benin",
+          "prefixes": [55, 58, 60, 63, 64, 65, 68, 94, 95, 98, 99],
+          "metadata": {
+            "website": "https://www.moov-africa.ci",
+            "color": "#FF6600"
+          }
+        },
+        "Celtiis": {
+          "name": "Celtiis",
+          "prefixes": [40, 41, 43, 44, 47, 48, 49, 92, 93],
+          "metadata": {
+            "website": null,
+            "color": null
+          }
+        }
+      },
+      "changelog": [
+        {
+          "date": "2026-02-25",
+          "change": "Initial data structure for Benin operators"
+        }
+      ]
+    }
+  }
+}

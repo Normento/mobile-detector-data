@@ -1,0 +1,24 @@
+{
+  "name": "@mobile-detector/data",
+  "version": "0.1.0",
+  "description": "Centralized operator data for mobile-detector packages",
+  "main": "operators.json",
+  "files": [
+    "operators.json",
+    "README.md"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate.js"
+  },
+  "keywords": [
+    "phone",
+    "operator",
+    "data",
+    "mobile"
+  ],
+  "author": "Norman",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
